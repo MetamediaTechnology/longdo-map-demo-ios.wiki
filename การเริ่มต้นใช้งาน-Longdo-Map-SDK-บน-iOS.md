@@ -82,3 +82,5 @@ ___
 - รัน Application (⌘+R) จะได้แผนที่ ใช้งานได้ดังภาพ
 
 ![Screen Shot 2015-08-13 at 2.36.55 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/e19188678f/Screen_Shot_2015-08-13_at_2.36.55_PM.png)
+
+[ดูตัวอย่างโปรแกรมที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/fd9b0c25e30f9622bc9b6ae9666252672f7806d6)
