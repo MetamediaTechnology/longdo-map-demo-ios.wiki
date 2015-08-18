@@ -16,6 +16,7 @@ MMLayer *layerThaichote = [_mapView layerName:LAYER_NAME_THAICHOTE];
 ___บรรทัดที่ 1___ เป็นการเรียกใช้งาน Layer Thaichot จาก LongdoMap SDK โดยชื่อ ```layerName:LAYER_NAME_THAICHOTE``` มาจากไฟล์ ```MMMapView.h```
 
 ___บรรทัดที่ 2___ เป็นการสั่งเซท Base Layer เป็น layerThaichote ตามที่เราต้องการ
+
 สุดท้ายจะได้ผลลัพธ์ดังภาพ
 
 ![Screen Shot 2015-08-18 at 8.41.36 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/2b35d0a144/Screen_Shot_2015-08-18_at_8.41.36_PM.png)
