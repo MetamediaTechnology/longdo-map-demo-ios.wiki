@@ -1,1 +1,1 @@
-[หน้าแรก](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki)
+[Tutorial](https://github.com/MetamediaTechnology/longdo-map-demo-ios/blob/master/README.md#tutorials)
