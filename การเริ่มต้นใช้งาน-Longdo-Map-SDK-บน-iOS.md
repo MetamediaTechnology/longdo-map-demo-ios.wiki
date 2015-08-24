@@ -11,6 +11,7 @@ ___
 ![Screen Shot 2015-08-13 at 2.11.55 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/3cf18f42c8/Screen_Shot_2015-08-13_at_2.11.55_PM.png)
 ___
 - ทำการเพิ่มไฟล์ Longdo Map SDK เข้าสู่โปรเจกต์
+ผู้พัฒนาสามารถดาวน์โหลด Library ได้จาก https://github.com/MetamediaTechnology/longdo-map-sdk-ios
 
 ![Screen Shot 2015-08-13 at 2.13.30 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/6903fc0ec0/Screen_Shot_2015-08-13_at_2.13.30_PM.png)
 ___
