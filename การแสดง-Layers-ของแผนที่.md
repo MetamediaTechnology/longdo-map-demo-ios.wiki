@@ -21,7 +21,7 @@ ___บรรทัดที่ 2___ เป็นการสั่งเซท B
 
 ![Screen Shot 2015-08-18 at 8.41.36 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/2b35d0a144/Screen_Shot_2015-08-18_at_8.41.36_PM.png)
 
-[ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/80254070bcd119f9dce9713dfad0a669c67d5cdc)
+[ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/2c35ddfb23424f6c312952633d44ae8053e0007b)
 
 ---
 ## การตั้งค่า Overlay Layer
@@ -36,7 +36,7 @@ MMLayer *layerPoiTransparent = [_mapView layerName:LAYER_NAME_POI_TRANSPARENT];
 
 ![Screen Shot 2015-08-18 at 8.41.56 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/42b257be38/Screen_Shot_2015-08-18_at_8.41.56_PM.png)
 
-[ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/1c46836152daade8945b2aade18076166ac2cd69)
+[ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/770d7b8900fd6a834ea2d965c22d2be3b507886d)
 
 ---
 ## ตัวอย่างการแสดงแผนที่จราจร
@@ -53,7 +53,7 @@ MMLayer *layerTraffic= [_mapView layerName:LAYER_NAME_TRAFFIC];
 
 ![Screen Shot 2015-08-18 at 8.44.00 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/4703b0f145/Screen_Shot_2015-08-18_at_8.44.00_PM.png)
 
-[ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/cc82d2f8f5d47701d7009ed680a1b55e8bc8b8ed)
+[ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/ee47fc60fca0d11d885b8be555cba16f9f2c14d8)
 
 ---
 ## การลบ Overlay Layers
@@ -74,4 +74,4 @@ MMLayer *layerTraffic= [_mapView layerName:LAYER_NAME_TRAFFIC];
 
 ![Screen Shot 2015-08-18 at 9.01.19 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/229ae64041/Screen_Shot_2015-08-18_at_9.01.19_PM.png)
 
-[ดูเฉลย](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/595d54bac1ac8dd8c388ce13ffdf03612919a4e3)
+[ดูเฉลย](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/a21bb27a1d0a11f2fa1db9d7563ca8f3833f3911)
