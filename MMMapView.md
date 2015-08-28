@@ -1,5 +1,3 @@
-# MMMapView
-
 ```obj-c
 @property(retain) id<MMMapViewDelegate> mapViewDelegate;
 ```
