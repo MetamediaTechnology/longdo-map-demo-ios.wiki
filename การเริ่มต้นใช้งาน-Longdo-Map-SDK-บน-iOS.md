@@ -4,7 +4,7 @@
 ___
 - ตั้งค่าโปรเจกต์ตามที่ต้องการ
 
-![Screen Shot 2015-08-13 at 2.10.57 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/13c217d57b/Screen_Shot_2015-08-13_at_2.10.57_PM.png)
+![Screen Shot 2015-08-13 at 2.10.57 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-08-13%20at%202.10.57%20PM.png)
 ___
 - บันทึกโปรเจกต์บนเครื่องคอมพิวเตอร์ในตำแหน่งที่ต้องการ
 
@@ -26,7 +26,7 @@ ___
 ___
 - ทำการเพิ่ม Libraries ที่จำเป็นต้องใช้ โดยเลือกที่ Project => Build Phases => Link Binary With Libraries แล้วเพิ่ม __OpenGLES.framework__ และ __QuartzCore.framework__
 
-![Screen Shot 2015-08-13 at 2.17.59 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-08-13%20at%202.17.59%20PM.png
+![Screen Shot 2015-08-13 at 2.17.59 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-08-13%20at%202.17.59%20PM.png)
 ___
 - ไปที่ Build Settings แล้วค้นหาคำว่า Other Linker Flags แล้วเพิ่ม __-add_load__ ลงไป
 
