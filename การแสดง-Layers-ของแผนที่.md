@@ -19,7 +19,7 @@ ___บรรทัดที่ 2___ เป็นการสั่งเซท B
 
 สุดท้ายจะได้ผลลัพธ์ดังภาพ
 
-![Screen Shot 2015-08-18 at 8.41.36 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/2b35d0a144/Screen_Shot_2015-08-18_at_8.41.36_PM.png)
+![Screen Shot 2015-08-18 at 8.41.36 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.22.25%20PM.png)
 
 [ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/2c35ddfb23424f6c312952633d44ae8053e0007b)
 
@@ -34,7 +34,7 @@ MMLayer *layerPoiTransparent = [_mapView layerName:LAYER_NAME_POI_TRANSPARENT];
 
 สุดท้ายจะได้ผลลัพธ์ดังในภาพด้านล่าง
 
-![Screen Shot 2015-08-18 at 8.41.56 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/42b257be38/Screen_Shot_2015-08-18_at_8.41.56_PM.png)
+![Screen Shot 2015-08-18 at 8.41.56 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.22.43%20PM.png)
 
 [ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/770d7b8900fd6a834ea2d965c22d2be3b507886d)
 
@@ -51,7 +51,7 @@ MMLayer *layerTraffic= [_mapView layerName:LAYER_NAME_TRAFFIC];
 [_mapView addOverlayLayer:layerTraffic];
 ```
 
-![Screen Shot 2015-08-18 at 8.44.00 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/4703b0f145/Screen_Shot_2015-08-18_at_8.44.00_PM.png)
+![Screen Shot 2015-08-18 at 8.44.00 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.23.04%20PM.png)
 
 [ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/ee47fc60fca0d11d885b8be555cba16f9f2c14d8)
 
@@ -72,6 +72,6 @@ MMLayer *layerTraffic= [_mapView layerName:LAYER_NAME_TRAFFIC];
 ## แบบฝึกหัดเรื่องการจัดการ Layers
 ให้สร้างปุ่มขึ้นมา 3 ปุ่ม Normal Traffic และ Sattlite ดังภาพ แล้วทำให้กดปุ่มแล้วเป็นการเปลี่ยน Layers ที่ใช้แสดงผลตามชื่อของปุ่ม
 
-![Screen Shot 2015-08-18 at 9.01.19 PM](http://git.longdo.com/uploads/kriangkrai/longdo-map-demo-ios/229ae64041/Screen_Shot_2015-08-18_at_9.01.19_PM.png)
+![Screen Shot 2015-08-18 at 9.01.19 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.23.28%20PM.png)
 
 [ดูเฉลย](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/a21bb27a1d0a11f2fa1db9d7563ca8f3833f3911)
