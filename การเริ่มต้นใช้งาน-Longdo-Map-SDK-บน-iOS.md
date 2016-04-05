@@ -6,6 +6,7 @@ ___
 
 ![Screen Shot 2015-08-13 at 2.10.57 PM](https://webdev.longdo.com/~kamonpop/github_host/how2.png)
 - บันทึกโปรเจกต์บนเครื่องคอมพิวเตอร์ในตำแหน่งที่ต้องการ
+
 ___
 - ทำการเพิ่มไฟล์ Longdo Map SDK เข้าสู่โปรเจกต์
 ผู้พัฒนาสามารถดาวน์โหลด Library ได้จาก https://github.com/MetamediaTechnology/longdo-map-sdk-ios
@@ -31,7 +32,7 @@ ___
 ```
 #import "MMMapView.h"
         
-@interface ViewController : UIViewController \<MMMapViewDelegate\> {  
+@interface ViewController : UIViewController <MMMapViewDelegate> {  
     IBOutlet MMMapView *_mapView;   
 }
 ```
