@@ -5,10 +5,7 @@ ___
 - ตั้งค่าโปรเจกต์ตามที่ต้องการ
 
 ![Screen Shot 2015-08-13 at 2.10.57 PM](https://webdev.longdo.com/~kamonpop/github_host/how2.png)
-___
 - บันทึกโปรเจกต์บนเครื่องคอมพิวเตอร์ในตำแหน่งที่ต้องการ
-
-![Screen Shot 2015-08-13 at 2.11.55 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-08-13%20at%202.10.57%20PM.png)
 ___
 - ทำการเพิ่มไฟล์ Longdo Map SDK เข้าสู่โปรเจกต์
 ผู้พัฒนาสามารถดาวน์โหลด Library ได้จาก https://github.com/MetamediaTechnology/longdo-map-sdk-ios
@@ -30,18 +27,19 @@ ___
   - import ```MMMapView.h```
   - implement ```MMMapViewDelegate``` 
   - สร้างตัวแปร ```IBOutlot MMMapView *_mapView;```
-
-    #import "MMMapView.h"
     
-    @interface ViewController : UIViewController <MMMapViewDelegate> {
-      
-      IBOutlet MMMapView *_mapView;
-      
-    }
+```
+#import "MMMapView.h"
+        
+@interface ViewController : UIViewController \<MMMapViewDelegate\> {  
+    IBOutlet MMMapView *_mapView;   
+}
+```
 
 ___
 - เปิดไฟล์ __MMMapViewDelegate.h__ จาก LongdoMapSDK แล้วคัดลอก methods ทั้งหมดมาไว้ใน __ViewController.m__
 
+```
     // Map Status
     - (void)mapView:(MMMapView *)mapView mapStatus:(int)status {      
     }
@@ -83,6 +81,7 @@ ___
     }
     - (void)onUserZooming:(MMMapView *)mapView {      
     }
+```
 
 ___
 - ไปที่ __Main.storyboard__ เพื่อสร้าง View สำหรับแสดงผลแผนที่
