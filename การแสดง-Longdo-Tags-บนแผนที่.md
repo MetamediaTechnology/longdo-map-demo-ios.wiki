@@ -1,6 +1,6 @@
 นักพัฒนา Longdo Map SDK for iOS สามารถใช้บริการแสดงผล Longdo Tags บนแผนที่ได้อย่างง่ายดาย โดย tag คือประเภทของสถานที่ที่ต้องการ ตัวอย่างเช่น โรงพยาบาล วัด โรงแรม ฯลฯ โดยสามารถค้นหาชื่อของ tag ได้จากเว็บไซต์ http://map.longdo.com แล้วค้นหาโดยขึ้นต้นว่า ___tag:___
 
-![Screen Shot 2015-08-24 at 11.28.42 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.33.17%20PM.png)
+![Screen Shot 2015-08-24 at 11.28.42 PM](https://webdev.longdo.com/~kamonpop/github_host/foodtag.png)
 
 ***
 
@@ -15,7 +15,7 @@ MMLongdoTag* tagHospital = [MMLongdoTag tagWithName:@"hospital"];
 [_mapView showLongdoTags:@[tagHospital] withLanguage:@"th"];
 ```
 
-![Screen Shot 2015-08-24 at 10.58.02 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.34.58%20PM.png)
+![Screen Shot 2015-08-24 at 10.58.02 PM](https://webdev.longdo.com/~kamonpop/github_host/gastag.png)
 
 [ตัวอย่างที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/a773adcca9c9bd5d2b3ecfcd10a4f91862fecb21)
 
@@ -58,8 +58,5 @@ MMLongdoTag* tagHospital = [MMLongdoTag tagWithName:@"hospital"];
 |   สถานีบริการน้ำมัน   |   gas_station |
 
 สร้างปุ่มปิดเปิดการแสดงผล Longdo Tags เพื่อ บนแผนที่ดังภาพตัวอย่าง
-
-![Screen Shot 2015-08-24 at 11.22.20 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.36.00%20PM.png)
-
 
 [ดูเฉลย](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/d02d00a9c908313356a20bf84a87e488768bc651)
