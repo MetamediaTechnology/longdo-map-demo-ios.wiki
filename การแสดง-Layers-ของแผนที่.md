@@ -19,7 +19,7 @@ ___บรรทัดที่ 2___ เป็นการสั่งเซท B
 
 สุดท้ายจะได้ผลลัพธ์ดังภาพ
 
-![Screen Shot 2015-08-18 at 8.41.36 PM](https://webdev.longdo.com/~kamonpop/github_host/thaichotelayer.png)
+![Screen Shot 2015-08-18 at 8.41.36 PM](https://webdev.longdo.com/~kamonpop/github_host/thaichoteoverlay.png)
 
 [ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/2c35ddfb23424f6c312952633d44ae8053e0007b)
 
