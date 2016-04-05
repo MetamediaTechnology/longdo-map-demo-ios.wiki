@@ -12,7 +12,7 @@
 
 ```
 MMLongdoTag* tagHospital = [MMLongdoTag tagWithName:@"hospital"];
-[_mapView showLongdoTags:@[tagHospital]];
+[_mapView showLongdoTags:@[tagHospital] withLanguage:@"th"];
 ```
 
 ![Screen Shot 2015-08-24 at 10.58.02 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.34.58%20PM.png)
