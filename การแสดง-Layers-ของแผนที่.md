@@ -72,6 +72,4 @@ MMLayer *layerTraffic= [_mapView layerName:LAYER_NAME_TRAFFIC];
 ## แบบฝึกหัดเรื่องการจัดการ Layers
 ให้สร้างปุ่มขึ้นมา 3 ปุ่ม Normal Traffic และ Sattlite ดังภาพ แล้วทำให้กดปุ่มแล้วเป็นการเปลี่ยน Layers ที่ใช้แสดงผลตามชื่อของปุ่ม
 
-![Screen Shot 2015-08-18 at 9.01.19 PM](https://www.spicydog.org/ftp/dropzone/Screen%20Shot%202015-09-06%20at%2011.23.28%20PM.png)
-
 [ดูเฉลย](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/a21bb27a1d0a11f2fa1db9d7563ca8f3833f3911)
