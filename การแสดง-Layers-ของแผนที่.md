@@ -34,7 +34,7 @@ MMLayer *layerPoiTransparent = [_mapView layerName:LAYER_NAME_POI_TRANSPARENT];
 
 สุดท้ายจะได้ผลลัพธ์ดังในภาพด้านล่าง
 
-![Screen Shot 2015-08-18 at 8.41.56 PM](https://webdev.longdo.com/~kamonpop/github_host/roadoverlay.png)
+![Screen Shot 2015-08-18 at 8.41.56 PM](https://webdev.longdo.com/~kamonpop/github_host/road_overlay.png)
 
 [ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/770d7b8900fd6a834ea2d965c22d2be3b507886d)
 
@@ -51,7 +51,7 @@ MMLayer *layerTraffic= [_mapView layerName:LAYER_NAME_TRAFFIC];
 [_mapView addOverlayLayer:layerTraffic];
 ```
 
-![Screen Shot 2015-08-18 at 8.44.00 PM](https://webdev.longdo.com/~kamonpop/github_host/trafficlayer.png)
+![Screen Shot 2015-08-18 at 8.44.00 PM](https://webdev.longdo.com/~kamonpop/github_host/traffic_layer.png)
 
 [ดูตัวอย่างที่สำเร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/commit/ee47fc60fca0d11d885b8be555cba16f9f2c14d8)
 
