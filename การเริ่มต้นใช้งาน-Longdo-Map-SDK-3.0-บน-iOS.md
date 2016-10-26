@@ -1,0 +1,88 @@
+1. สร้าง Project ใหม่บนโปรแกรม XCode เลือก Single View Application
+
+    ![](https://webdev.longdo.com/~kamonpop/github_host/how1.png)
+
+
+2. ตั้งค่าโปรเจกต์ตามที่ต้องการ
+
+    ![](https://webdev.longdo.com/~kamonpop/github_host/how3_2.png)
+
+    - บันทึกโปรเจกต์บนเครื่องคอมพิวเตอร์ในตำแหน่งที่ต้องการ
+
+
+3. เพิ่ม LongdoMap Framework
+    - แตกไฟล์ LongdoMapSDK.framework.zip
+    - ทำการเพิ่มไฟล์ Longdo Map SDK เข้าสู่โปรเจกต์ ผู้พัฒนาสามารถดาวน์โหลด Library ได้จาก https://github.com/MetamediaTechnology/longdo-map-sdk-ios/releases
+    - เลือก Copy items if needed
+
+    ![](https://webdev.longdo.com/~kamonpop/github_host/how3_3.png)
+    ![](https://webdev.longdo.com/~kamonpop/github_host/how3_4.png)
+
+
+4. เพิ่ม Script
+    - ติดตั้ง [Carthage.pkg](https://github.com/Carthage/Carthage/releases)
+    - ไปที่แท็บ Build Phases ใน Project Settings คลิกที่ปุ่ม + ด้านบนซ้าย เลือก New Run Script Phase
+    - เพิ่มคำสั่ง ```/usr/local/bin/carthage copy-frameworks``` ในหัวข้อ Run Script ที่เพิ่มมา
+    - เพิ่ม ```$(SRCROOT)/LongdoMapSDK.framework``` ใน Input Files ด้านล่าง
+
+    ![Screen Shot 2015-08-13 at 2.17.59 PM](https://webdev.longdo.com/~kamonpop/github_host/how5.png)
+
+
+5. ไปที่ __ViewController.swift__ 
+    - import ```LongdoMapSDK```
+    - เพิ่ม ```MKMapViewDelegate``` ให้กับ class
+    - สร้างตัวแปร ```@IBOutlet weak var map: LongdoMapView!```
+    
+    ```
+    import LongdoMapSDK
+
+    class ViewController: UIViewController, MKMapViewDelegate {
+        @IBOutlet weak var map: LongdoMapView!
+    ```
+
+
+6. ไปที่ __Main.storyboard__ ลาก UIView ไปที่ View Controller สำหรับแสดงผลแผนที่ กำหนด constraint ตามที่ต้องการให้เรียบร้อย
+
+    ![](https://webdev.longdo.com/~kamonpop/github_host/how3_5.png)
+
+
+7. เลือกที่ View ที่จะใช้ในการแสดงแผนที่ แล้วไปที่ __indentity inspector__ (ปุ่มที่ 3 ของแถบด้านขวา) เลือก Class เป็น __LongdoMapView__
+
+    ![Screen Shot 2015-08-13 at 2.33.28 PM](https://webdev.longdo.com/~kamonpop/github_host/how3_6.png)
+
+
+8. กำหนดค่าใน Storyboard
+    - ไปที่ __Connection Inspector__ (ปุ่มสุดท้ายของแถบด้านขวา) แล้วลากเม้าส์จากวงกลมของ __New Referencing Outlet__ ไปที่ __View Controller__ ทางด้านซ้าย แล้วปล่อยเม้าส์ จากนั้นเลือก __map__
+    - จาก __Connection Inspector__ ลากเม้าส์จากวงกลมของ __delegate__ ไปที่ __View Controller__ ทางด้านซ้าย แล้วปล่อยเม้าส์
+
+    ![Screen Shot 2015-08-13 at 2.34.39 PM](https://webdev.longdo.com/~kamonpop/github_host/how3_7.png)
+
+
+9. กลับไปที่ __ViewController.swift__ แล้วเพิ่มคำสั่งต่อไปนี้ลงในส่วนของ ```viewDidLoad()```
+
+    ```
+    map.setKey("LONGDO_MAP_DEMO_API_KEY")
+    map.addLongdoOverlay(LongdoMode.POI)
+    ```
+    โดยที่ LONGDO_MAP_DEMO_API_KEY คือ API Key ที่ได้รับมาจาก [เว็บไซต์ Longdo Map (https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%82%E0%B8%AD-API-Key-%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99-Longdo-Map)
+ 
+    ![Screen Shot 2015-08-13 at 2.36.36 PM](https://webdev.longdo.com/~kamonpop/github_host/apikey.png)
+
+
+10. เพิ่ม function ด้านล่างลงใน class ViewController
+
+    ```
+    func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
+        if overlay is LongdoTileOverlay {
+            return LongdoTileOverlayRenderer(tileOverlay: overlay as! LongdoTileOverlay)
+        }
+        return MKPolylineRenderer()
+    }
+    ```
+
+
+11. รัน Application (⌘+R) จะได้แผนที่ ใช้งานได้ดังภาพ
+
+    ![Screen Shot 2015-08-13 at 2.36.55 PM](https://webdev.longdo.com/~kamonpop/github_host/how3_8.png)
+
+    [ดูตัวอย่างโปรแกรมที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/tree/Mapkit)
