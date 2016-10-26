@@ -3,10 +3,10 @@
 
 ## Version 2.x
 1. [การเริ่มต้นใช้งาน Longdo Map SDK บน iOS](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การเริ่มต้นใช้งาน-Longdo-Map-SDK-2.x-บน-iOS)
-2. [การแสดง Layers ของแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87-Layers-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88)
-3. [การแสดงหมุดบนแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%AB%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%9A%E0%B8%99%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88)
-4. [การควบคุมเลื่อนพิกัดและระดับการซูมของแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การควบคุมเลื่อนพิกัดและระดับการซูมของแผนที่)
-5. [การแสดง Longdo Tags บนแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การแสดง-Longdo-Tags-บนแผนที่)
+2. [การแสดง Layers ของแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B2.x%5D-การแสดง-Layers-ของแผนที่)
+3. [การแสดงหมุดบนแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B2.x%5D-การแสดงหมุดบนแผนที่)
+4. [การควบคุมเลื่อนพิกัดและระดับการซูมของแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B2.x%5D-การควบคุมเลื่อนพิกัดและระดับการซูมของแผนที่)
+5. [การแสดง Longdo Tags บนแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B2.x%5D-การแสดง-Longdo-Tags-บนแผนที่)
 
 ## Version 3.x
 1. [การเริ่มต้นใช้งาน Longdo Map SDK บน iOS](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การเริ่มต้นใช้งาน-Longdo-Map-SDK-3.x-บน-iOS)
