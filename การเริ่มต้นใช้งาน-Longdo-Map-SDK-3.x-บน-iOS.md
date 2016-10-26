@@ -33,7 +33,7 @@
     - เพิ่ม ```MKMapViewDelegate``` ให้กับ class
     - สร้างตัวแปร ```@IBOutlet weak var map: LongdoMapView!```
     
-    ```
+    ```swift
     import LongdoMapSDK
 
     class ViewController: UIViewController, MKMapViewDelegate {
@@ -60,7 +60,7 @@
 
 9. กลับไปที่ __ViewController.swift__ แล้วเพิ่มคำสั่งต่อไปนี้ลงในส่วนของ ```viewDidLoad()```
 
-    ```
+    ```swift
     map.setKey("LONGDO_MAP_DEMO_API_KEY")
     map.addLongdoOverlay(LongdoMode.POI)
     ```
@@ -71,7 +71,7 @@
 
 10. เพิ่ม function ด้านล่างลงใน class ViewController
 
-    ```
+    ```swift
     func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
         if overlay is LongdoTileOverlay {
             return LongdoTileOverlayRenderer(tileOverlay: overlay as! LongdoTileOverlay)
