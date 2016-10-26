@@ -29,7 +29,7 @@ ___
   - implement ```MMMapViewDelegate``` 
   - สร้างตัวแปร ```IBOutlot MMMapView *_mapView;```
     
-```
+```obj-c
 #import "MMMapView.h"
         
 @interface ViewController : UIViewController <MMMapViewDelegate> {  
@@ -40,7 +40,7 @@ ___
 ___
 - เปิดไฟล์ __MMMapViewDelegate.h__ จาก LongdoMapSDK แล้วคัดลอก methods ทั้งหมดมาไว้ใน __ViewController.m__
 
-```
+```obj-c
     // Map Status
     - (void)mapView:(MMMapView *)mapView mapStatus:(int)status {      
     }
@@ -102,7 +102,7 @@ ___
 ___
 - ไปที่ ViewController.m แล้วเพิ่มคำสั่งต่อไปนี้ลงในส่วนของ ```viewDidLoad```
 
-```
+```obj-c
   _mapView.mapViewDelegate = self;
   [_mapView initMapWithKey:@"LONGDO_MAP_DEMO_API_KEY"];
  ```
