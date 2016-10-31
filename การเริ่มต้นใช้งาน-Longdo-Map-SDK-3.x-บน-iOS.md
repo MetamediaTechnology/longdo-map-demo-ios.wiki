@@ -85,4 +85,4 @@
 
     ![Screen Shot 2015-08-13 at 2.36.55 PM](https://webdev.longdo.com/~kamonpop/github_host/ss.png)
 
-    [ดูตัวอย่างโปรแกรมที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios/tree/Mapkit)
+    [ดูตัวอย่างโปรแกรมที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios)
