@@ -6,7 +6,7 @@
 - เลือก Longdo Map API
 จะพบกับหน้าสำหรับการขอ API Key
 
-![Screen Shot 2015-08-13 at 2.44.36 PM](http://webdev.longdo.com/~kamonpop/github_host/apikey.png)
+![Screen Shot 2015-08-13 at 2.44.36 PM](https://usermap.longdo.com/ipao/github_host/apikey.png)
 
 - กรอกข้อมูลรายละเอียดสำหรับใช้งาน API Key สำหรับ iOS Application ให้ใช้ชื่อ Bundle ID แล้วกด Generate key
 - นำ API Key ที่ได้รับไปใช้งานกับ API หรือ SDK ได้ตามเงื่อนไขการใช้งาน
