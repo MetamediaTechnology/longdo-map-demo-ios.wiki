@@ -76,11 +76,16 @@
 10. เพิ่ม function ด้านล่างลงใน class ViewController
 
     ```swift
+    func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
+        let annView = map.mapView(mapView, viewFor: annotation)
+        //Developer customize here
+        return annView
+    }
+
     func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
-        if overlay is LMTileOverlay {
-            return LMTileOverlayRenderer(tileOverlay: overlay as! LMTileOverlay)
-        }
-        return MKPolylineRenderer()
+        let overlayRenderer = map.mapView(mapView, rendererFor: overlay)
+        //Developer customize here
+        return overlayRenderer
     }
     ```
 
