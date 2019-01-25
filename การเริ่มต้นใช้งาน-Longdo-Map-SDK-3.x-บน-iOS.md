@@ -87,6 +87,10 @@
         //Developer customize here
         return overlayRenderer
     }
+
+    func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
+        map.mapView(mapView, regionDidChangeAnimated: animated)
+    }
     ```
 
 
