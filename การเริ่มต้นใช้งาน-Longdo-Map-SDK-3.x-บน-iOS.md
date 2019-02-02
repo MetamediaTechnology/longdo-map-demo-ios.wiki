@@ -67,7 +67,7 @@
     ```swift
     //กรณีใช้ Online API
     map.setKey("LONGDO_MAP_DEMO_API_KEY")
-    //กรณีใช้ Longdo Box
+    //กรณีใช้ Longdo Box (หากมี referer restrictions ให้เพิ่ม longdo://[bundleid] ในฝั่ง server เพิ่มเติม)
     map.boxDomain = URL(string: "https://yourdomain.com")
 
     map.addLMOverlay(LMMode.POI)
