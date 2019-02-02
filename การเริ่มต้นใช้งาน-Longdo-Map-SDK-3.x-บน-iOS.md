@@ -65,7 +65,11 @@
 9. กลับไปที่ __ViewController.swift__ แล้วเพิ่มคำสั่งต่อไปนี้ลงในส่วนของ ```viewDidLoad()```
 
     ```swift
+    //กรณีใช้ Online API
     map.setKey("LONGDO_MAP_DEMO_API_KEY")
+    //กรณีใช้ Longdo Box
+    map.boxDomain = URL(string: "https://yourdomain.com")
+
     map.addLMOverlay(LMMode.POI)
     ```
     โดยที่ LONGDO_MAP_DEMO_API_KEY คือ API Key ที่ได้รับมาจาก [เว็บไซต์ Longdo Map](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%82%E0%B8%AD-API-Key-%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99-Longdo-Map)
@@ -78,18 +82,19 @@
     ```swift
     func mapView(_ mapView: MKMapView, viewFor annotation: MKAnnotation) -> MKAnnotationView? {
         let annView = map.mapView(mapView, viewFor: annotation)
-        //Developer customize here
+        //Developer additional code
         return annView
     }
 
     func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
         let overlayRenderer = map.mapView(mapView, rendererFor: overlay)
-        //Developer customize here
+        //Developer additional code
         return overlayRenderer
     }
 
     func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
         map.mapView(mapView, regionDidChangeAnimated: animated)
+        //Developer additional code
     }
     ```
 
