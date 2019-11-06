@@ -32,7 +32,7 @@
     ![Screen Shot 2015-08-13 at 2.17.59 PM](https://usermap.longdo.com/ipao/github_host/how5.png)
    
    กรณีเพิ่มไฟล์ด้วยตนเองเท่านั้นและใช้ Xcode 11 ขึ้นไป
-    - ไปที่แท็บ General ใน Project Settings ในส่วน Frameworks, Libraries and Embedded Content มองหา LongdoMapSDK และเลือก Embedded เป็น Embedded & Sign
+    - ไปที่แท็บ General ใน Project Settings ในส่วน Frameworks, Libraries and Embedded Content มองหา LongdoMapSDK และเลือก Embed เป็น Embed & Sign
 
     ![Screen Shot 2015-08-13 at 2.17.59 PM](https://usermap.longdo.com/ipao/github_host/how4_1.png)
 
