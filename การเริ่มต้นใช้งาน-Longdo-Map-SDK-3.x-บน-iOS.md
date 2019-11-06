@@ -15,21 +15,26 @@
     - สั่ง `pod install` บน terminal ในตำแหน่งของโปรเจกต์
 
    **กรณีเพิ่มไฟล์ด้วยตนเอง**
-    - แตกไฟล์ LongdoMapSDK.framework.zip
     - ทำการเพิ่มไฟล์ Longdo Map SDK เข้าสู่โปรเจกต์ ผู้พัฒนาสามารถดาวน์โหลด Library ได้จาก https://github.com/MetamediaTechnology/longdo-map-sdk-ios/releases
+    - แตกไฟล์ LongdoMapSDK.xcframework.zip (Xcode 11 ขึ้นไป) หรือ LongdoMapSDK.framework.zip (Xcode 10 หรือต่ำกว่า)
     - เลือก Copy items if needed
 
     ![](https://usermap.longdo.com/ipao/github_host/how3_3.png)
     ![](https://usermap.longdo.com/ipao/github_host/how3_4.png)
 
 
-4. เพิ่ม Script (สำหรับกรณีเพิ่มไฟล์ด้วยตนเองเท่านั้น)
+4. เพิ่ม Script (สำหรับกรณีเพิ่มไฟล์ด้วยตนเองเท่านั้นและใช้ Xcode 10 หรือต่ำกว่า)
     - ติดตั้ง [Carthage.pkg](https://github.com/Carthage/Carthage/releases)
     - ไปที่แท็บ Build Phases ใน Project Settings คลิกที่ปุ่ม + ด้านบนซ้าย เลือก New Run Script Phase
     - เพิ่มคำสั่ง ```/usr/local/bin/carthage copy-frameworks``` ในหัวข้อ Run Script ที่เพิ่มมา
     - เพิ่ม ```$(SRCROOT)/LongdoMapSDK.framework``` ใน Input Files ด้านล่าง
 
     ![Screen Shot 2015-08-13 at 2.17.59 PM](https://usermap.longdo.com/ipao/github_host/how5.png)
+   
+   กรณีเพิ่มไฟล์ด้วยตนเองเท่านั้นและใช้ Xcode 11 ขึ้นไป
+    - ไปที่แท็บ General ใน Project Settings ในส่วน Frameworks, Libraries and Embedded Content มองหา LongdoMapSDK และเลือก Embedded เป็น Embedded & Sign
+
+    ![Screen Shot 2015-08-13 at 2.17.59 PM](https://usermap.longdo.com/ipao/github_host/how4_1.png)
 
 
 5. ไปที่ __ViewController.swift__ 
