@@ -106,9 +106,7 @@ ___
   _mapView.mapViewDelegate = self;
   [_mapView initMapWithKey:@"LONGDO_MAP_DEMO_API_KEY"];
  ```
- โดยที่ LONGDO_MAP_DEMO_API_KEY คือ API Key ที่ได้รับมาจาก [เว็บไซต์ Longdo Map](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%82%E0%B8%AD-API-Key-%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99-Longdo-Map)
- 
-![Screen Shot 2015-08-13 at 2.36.36 PM](https://usermap.longdo.com/ipao/github_host/apikey.png)
+ โดยที่ LONGDO_MAP_DEMO_API_KEY คือ API Key ที่ได้รับมาจาก [เว็บไซต์ Longdo Map](https://map.longdo.com/docs/javascript/getapi)
 
 ___
 - รัน Application (⌘+R) จะได้แผนที่ ใช้งานได้ดังภาพ
