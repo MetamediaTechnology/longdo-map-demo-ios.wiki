@@ -16,3 +16,6 @@
 3. [การแสดง Longdo Tags บนแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B3.x%5D-การแสดง-Longdo-Tags-บนแผนที่)
 4. [การค้นหาสถานที่และเส้นทาง](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B3.x%5D-การค้นหาสถานที่และเส้นทาง)
 5. [การควบคุมระดับการซูมของแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B3.x%5D-การควบคุมระดับการซูมของแผนที่)
+
+## Version 4.x
+1. [การเริ่มต้นใช้งาน Longdo Map SDK บน iOS](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การเริ่มต้นใช้งาน-Longdo-Map-Framework-4.x-บน-iOS)
