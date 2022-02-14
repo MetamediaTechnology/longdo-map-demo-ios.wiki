@@ -1,7 +1,7 @@
 # การใช้งาน Longdo Map SDK
 [การขอ API Key สำหรับการใช้งาน Longdo Map](https://map.longdo.com/docs/javascript/getapi)
 
-## Version 2.x
+## Version 2.x (Deprecated)
 1. [การเริ่มต้นใช้งาน Longdo Map SDK บน iOS](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การเริ่มต้นใช้งาน-Longdo-Map-SDK-2.x-บน-iOS)
 2. [การแสดง Layers ของแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B2.x%5D-การแสดง-Layers-ของแผนที่)
 3. [การแสดงหมุดบนแผนที่](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B2.x%5D-การแสดงหมุดบนแผนที่)
