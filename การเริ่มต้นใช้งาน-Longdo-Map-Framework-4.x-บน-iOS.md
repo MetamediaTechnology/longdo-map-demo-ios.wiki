@@ -56,15 +56,32 @@
     ![Connection Inspector](https://usermap.longdo.com/ipao/github_host/sdk4.8.png)
 
 
-9. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController
+9. กำหนด [apiKey](https://map.longdo.com/docs/javascript/getapi) ใน viewDidLoad
 
     ```swift
-    map.location(CLLocationCoordinate2DMake(13.67, 101.52))
+    map.apiKey = "YOUR_API_KEY"
     ```
 
 
-10. รัน Application (⌘+R) จะได้แผนที่ ใช้งานได้ดังภาพ
+10. สั่ง `map.render()` ใน viewDidLoad
 
-    ![ภาพการรันแอปพลิเคชั่น](https://usermap.longdo.com/ipao/github_host/sdk4.10.png)
+    ```swift
+    map.render()
+    ```
+
+
+11. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController
+
+    ```swift
+    let loc = [ "lon": 100.5, "lat": 13.7 ]
+    let home = map.ldobject("Marker", with: [loc, ["detail": "Home"]])
+    let _ = map.call(method: "Overlays.add", args: [arg])
+    let _ = map.objectCall(ldobject: arg, method: "pop", args: [true])
+    ```
+
+
+12. รัน Application (⌘+R) จะได้แผนที่ ใช้งานได้ดังภาพ
+
+    ![ภาพการรันแอปพลิเคชั่น](https://usermap.longdo.com/ipao/github_host/ss4.png)
 
     [ดูตัวอย่างโปรแกรมที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios)
