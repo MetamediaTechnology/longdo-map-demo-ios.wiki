@@ -13,3 +13,4 @@
 * [LongdoMap](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B4.x%5D-LongdoMap)
 * [LongdoMap.Option](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B4.x%5D-LongdoMap.Option)
 * [Constant](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B4.x%5D-Constant)
+* [Type](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/%5B4.x%5D-Type)
