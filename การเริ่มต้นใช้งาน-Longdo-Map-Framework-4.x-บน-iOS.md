@@ -19,7 +19,7 @@
     ![Add Packages](https://usermap.longdo.com/ipao/github_host/sdk4.3.png)
 
 
-4. กรณีมีหลาย Target ให้ทำการเลือก Framework เพิ่มเติมในแต่ละ Target
+4. กรณีมีหลาย Target ให้ทำการเลือก Framework เพิ่มเติมในแต่ละ Target (หากมี Framework ปรากฏอยู่แล้วสามารถข้ามขั้นตอนนี้ไป)
     - ไปที่แท็บ General ใน Project Settings
     - คลิกปุ่มบวกด้านล่างในส่วนของ Frameworks, Libraries, and Embedded Content
     - เลือก LongdoMapFramework จากหน้าต่างที่แสดงขึ้นมา แล้วคลิกปุ่ม Add
