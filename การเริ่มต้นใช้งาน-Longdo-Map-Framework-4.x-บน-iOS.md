@@ -70,13 +70,20 @@
     ```
 
 
-11. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController
+11. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController และกำหนด map.options.onReady ใน viewDidload เรียกมายัง function ที่สร้าง เพื่อให้เรียกใช้ทันทีหลังโปรแกรมสร้างแผนที่เสร็จ
 
     ```swift
-    let loc = [ "lon": 100.5, "lat": 13.7 ]
-    let home = map.ldobject("Marker", with: [loc, ["detail": "Home"]])
-    let _ = map.call(method: "Overlays.add", args: [arg])
-    let _ = map.objectCall(ldobject: arg, method: "pop", args: [true])
+    func test() {
+        if let loc = map.call(method: "location", args: nil) {
+            let home = map.createSphereObject("Marker", with: [loc, ["detail": "Home"]])
+            let _ = map.call(method: "Overlays.add", args: [home])
+            let _ = map.objectCall(sphereObject: home, method: "pop", args: [true])
+        }
+    }
+    ```
+
+    ```swift
+    map.options.onReady = test
     ```
 
 
