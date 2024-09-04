@@ -70,7 +70,7 @@
     ```
 
 
-11. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController และกำหนด map.options.onReady ใน viewDidload เรียกมายัง function ที่สร้าง เพื่อให้เรียกใช้ทันทีหลังโปรแกรมสร้างแผนที่เสร็จ
+11. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController และกำหนด `map.options.onReady` ใน viewDidload ก่อนบรรทัด `map.render()` เรียกมายัง function ที่สร้าง เพื่อให้เรียกใช้ทันทีหลังโปรแกรมสร้างแผนที่เสร็จ
 
     ```swift
     func test() {
