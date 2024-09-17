@@ -1,94 +1,93 @@
-1. สร้าง Project ใหม่บนโปรแกรม XCode เลือก App
+1. สร้าง Project ใหม่บนโปรแกรม XCode จากเมนูหรือหน้าแรก
 
-    ![New Project](https://usermap.longdo.com/ipao/github_host/sdk4.1.png)
-
-
-2. ตั้งค่าโปรเจกต์ตามที่ต้องการ
-
-    ![Setting](https://usermap.longdo.com/ipao/github_host/sdk4.2.png)
-
-    - บันทึกโปรเจกต์บนเครื่องคอมพิวเตอร์ในตำแหน่งที่ต้องการ
+    ![New Project](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/1.1.png)
 
 
-3. ทำการ Add Packages
+2. เลือก iOS ที่แท็บด้านบนแล้วเลือก App กดปุ่ม Next
+
+    ![Select Type](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/2.1.png)
+
+3. ตั้งชื่อ Product Name และเลือก Interface เป็น SwiftUI กดปุ่ม Next
+
+    ![Setup Project](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/3.1.png)
+
+4. บันทึกโปรเจกต์บนเครื่องคอมพิวเตอร์ในตำแหน่งที่ต้องการ
+
+5. ทำการ Add Packages
     - ไปที่เมนู Files และเลือก Add Packages...
+
+    ![Menu Add Packages](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/5.1.png)
+
     - วางลิงก์ https://github.com/MetamediaTechnology/longdo-map-ios-framework ลงที่ด้านบนขวาของหน้าต่างที่แสดงขึ้นมา
     - Dependency Rules เลือก Up to Next Major Version
     - คลิกปุ่ม Add Package
 
-    ![Add Packages](https://usermap.longdo.com/ipao/github_host/sdk4.3.png)
+    ![Add Packages](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/5.2.png)
 
+    - คลิกปุ่ม Add Package ที่ Popup อีกครั้ง
 
-4. กรณีมีหลาย Target ให้ทำการเลือก Framework เพิ่มเติมในแต่ละ Target (หากมี Framework ปรากฏอยู่แล้วสามารถข้ามขั้นตอนนี้ไป)
-    - ไปที่แท็บ General ใน Project Settings
+    ![Confirm Add Packages](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/5.3.png)
+
+6. กรณีมีหลาย Target ให้ทำการเลือก Framework เพิ่มเติมในแต่ละ Target (หากมี Framework ปรากฏอยู่แล้วสามารถข้ามขั้นตอนนี้ไป)
+    - เลือกชื่อ Project ที่แท็บด้านซ้าย
+
+    ![Select Project](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/6.1.png)
+
+    - ที่ด้านซ้ายของตรงกลาง เลือก TARGETS ที่จะเพิ่ม framework
+    - ที่แท็บด้านบนเลือก General
+
+    ![Select Window](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/6.2.png)
+
     - คลิกปุ่มบวกด้านล่างในส่วนของ Frameworks, Libraries, and Embedded Content
     - เลือก LongdoMapFramework จากหน้าต่างที่แสดงขึ้นมา แล้วคลิกปุ่ม Add
 
-    ![Frameworks, Libraries, and Embedded Content](https://usermap.longdo.com/ipao/github_host/sdk4.4.1.png)
-    ![LongdoMapFramework](https://usermap.longdo.com/ipao/github_host/sdk4.4.2.png)
-   
+    ![Add Framework](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/6.3.png)
 
-5. ไปที่ __ViewController.swift__ หรือไฟล์ที่ต้องการเพิ่มแผนที่
-    - เพิ่ม import ```LongdoMapFramework```
-    - สร้างตัวแปร ```@IBOutlet weak var map: LongdoMap!```
+7. เลือก __ContentView__ ที่แท็บด้านซ้าย หรือไฟล์ view ที่ต้องการเพิ่มแผนที่
+
+    ![Edit Code](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/7.1.png)
+
+    - แก้ไขโค้ดให้มีลักษณะตามด้านล่าง และกำหนด [apikey](https://map.longdo.com/docs/javascript/getapi) ในบรรทัด ```map.apiKey = ""``` ให้เป็นไปตามรหัสที่ลงทะเบียนไว้
     
     ```swift
+    import SwiftUI
     import LongdoMapFramework
 
-    class ViewController: UIViewController {
-        @IBOutlet weak var map: LongdoMap!
-    ```
+    struct ContentView: View {
+        let map = LongdoMap()
+        var body: some View {
+            VStack {
+                Map(map: map)
+                    .ignoresSafeArea()
+            }
+        }
+    }
 
+    #Preview {
+        ContentView()
+    }
 
-6. ไปที่ __Main.storyboard__ ลาก WebKit View ไปที่ View Controller สำหรับแสดงผลแผนที่ กำหนด constraint ตามที่ต้องการให้เรียบร้อย
-
-    ![WebKit View](https://usermap.longdo.com/ipao/github_host/sdk4.6.png)
-
-
-7. เลือกที่ View ที่จะใช้ในการแสดงแผนที่ แล้วไปที่ __Indentity Inspector__ (ปุ่มที่ hi-light สีชมพูด้านบนขวาตามรูป) เลือก Class เป็น __LongdoMap__
-
-    ![Indentity Inspector](https://usermap.longdo.com/ipao/github_host/sdk4.7.png)
-
-
-8. กำหนดค่าใน Storyboard
-    - ไปที่ __Connection Inspector__ (ปุ่มสุดท้ายของแถบด้านขวา) แล้วลากเม้าส์จากวงกลมของ __New Referencing Outlet__ ไปที่ __View Controller__ ทางด้านซ้าย แล้วปล่อยเม้าส์ จากนั้นเลือก __map__
-
-    ![Connection Inspector](https://usermap.longdo.com/ipao/github_host/sdk4.8.png)
-
-
-9. กำหนด [apiKey](https://map.longdo.com/docs/javascript/getapi) ใน viewDidLoad
-
-    ```swift
-    map.apiKey = "YOUR_API_KEY"
-    ```
-
-
-10. สั่ง `map.render()` ใน viewDidLoad
-
-    ```swift
-    map.render()
-    ```
-
-
-11. ลองใช้งานฟังก์ชั่น function อื่นๆ ใน class ViewController และกำหนด `map.options.onReady` ใน viewDidload ก่อนบรรทัด `map.render()` เรียกมายัง function ที่สร้าง เพื่อให้เรียกใช้ทันทีหลังโปรแกรมสร้างแผนที่เสร็จ
-
-    ```swift
-    func test() {
-        if let loc = map.call(method: "location", args: nil) {
-            let home = map.createSphereObject("Marker", with: [loc, ["detail": "Home"]])
-            let _ = map.call(method: "Overlays.add", args: [home])
-            let _ = map.objectCall(sphereObject: home, method: "pop", args: [true])
+    struct Map: UIViewRepresentable {
+        var map: LongdoMap
+    
+        func makeUIView(context: Context) -> LongdoMap {
+            map.apiKey = ""
+            map.render()
+            return map
+        }
+    
+        func updateUIView(_ uiView: LongdoMap, context: Context) {
+        
         }
     }
     ```
 
-    ```swift
-    map.options.onReady = test
-    ```
+8. ทดสอบการใช้งานโดยเลือก device ที่ต้องการ ในที่นี้จะเลือก iPhone 16 ซึ่งเป็น simulator และกดปุ่ม run รูปสามเหลี่ยม
 
+    ![Run App](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/8.1.png)
 
-12. รัน Application (⌘+R) จะได้แผนที่ ใช้งานได้ดังภาพ
+    - ตัวอย่าง application เมื่อ run สำเร็จ
 
-    ![ภาพการรันแอปพลิเคชั่น](https://usermap.longdo.com/ipao/github_host/ss4.png)
+    ![Finish APp](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/finish.png)
 
     [ดูตัวอย่างโปรแกรมที่เสร็จแล้ว](https://github.com/MetamediaTechnology/longdo-map-demo-ios)
