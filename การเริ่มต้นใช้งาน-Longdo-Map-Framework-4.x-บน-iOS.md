@@ -47,7 +47,7 @@
 
     ![Edit Code](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/7.1.png?v2)
 
-    - แก้ไขโค้ดให้มีลักษณะตามด้านล่าง และกำหนด [apikey](https://map.longdo.com/docs/javascript/getapi) ในบรรทัด ```map.apiKey = ""``` ให้เป็นไปตามรหัสที่ลงทะเบียนไว้
+    - แก้ไขโค้ดให้มีลักษณะตามด้านล่าง และกำหนด [apikey](https://map.longdo.com/docs/javascript/getapi) ในบรรทัด ```map.apiKey =``` ให้เป็นไปตามรหัสที่ลงทะเบียนไว้
     
     ```swift
     import SwiftUI
@@ -71,7 +71,7 @@
         var map: LongdoMap
     
         func makeUIView(context: Context) -> LongdoMap {
-            map.apiKey = ""
+            map.apiKey = "แทนที่ด้วย API Key ของคุณ"
             map.render()
             return map
         }
@@ -82,7 +82,26 @@
     }
     ```
 
-8. ทดสอบการใช้งานโดยเลือก device ที่ต้องการ ในที่นี้จะเลือก iPhone 16 ซึ่งเป็น simulator และกดปุ่ม run รูปสามเหลี่ยม
+8. ลองเพิ่มปุ่มแสดงสภาพการจราจรบนแผนที่ โดยแก้ไขโค้ดส่วน ```struct ContentView``` ดังนี้ (สามารถข้ามข้อนี้ไปได้)
+
+    ```swift
+    struct ContentView: View {
+        let map = LongdoMap()
+        var body: some View {
+            VStack {
+                Map(map: map)
+                    .ignoresSafeArea()
+                Button("Show Traffic", action: showTraffic)
+            }
+        }
+    
+        func showTraffic() {
+            let _ = map.call(method: "Layers.add", args: [map.ldstatic("Layers", with: "TRAFFIC")])
+        }
+    }
+    ```
+
+9. ทดสอบการใช้งานโดยเลือก device ที่ต้องการ ในที่นี้จะเลือก iPhone 16 ซึ่งเป็น simulator และกดปุ่ม run รูปสามเหลี่ยม
 
     ![Run App](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/8.1.png?v2)
 
