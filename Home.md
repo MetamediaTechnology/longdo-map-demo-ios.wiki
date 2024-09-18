@@ -19,3 +19,7 @@
 
 ## Version 4.x
 1. [การเริ่มต้นใช้งาน Longdo Map Framework บน iOS](https://github.com/MetamediaTechnology/longdo-map-demo-ios/wiki/การเริ่มต้นใช้งาน-Longdo-Map-Framework-4.x-บน-iOS)
+2. [การแสดง Layers ของแผนที่](https://map.longdo.com/docs3/ios/maplayers/createmap)
+3. [การควบคุมระดับการซูมของแผนที่](https://map.longdo.com/docs3/ios/ui/map-zoom)
+4. [การค้นหาสถานที่และเส้นทาง](https://map.longdo.com/docs3/ios/routing/routing-api)
+5. [การแสดงสถานที่ใกล้เคียงบนแผนที่](https://map.longdo.com/docs3/ios/etc/nearby-search)
