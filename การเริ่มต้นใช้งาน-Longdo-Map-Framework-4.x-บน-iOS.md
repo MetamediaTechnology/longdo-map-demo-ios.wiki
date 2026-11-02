@@ -1,3 +1,5 @@
+> ข้อกำหนด: Longdo Map Framework 4.1.5 ขึ้นไป รองรับ iOS 15.0 ขึ้นไป และต้องใช้ Xcode 16 ขึ้นไป
+
 1. สร้าง Project ใหม่บนโปรแกรม XCode จากเมนูหรือหน้าแรก
 
     ![New Project](https://usermap.longdo.com/ipao/github_host/sdk_tutorial/1.1.png?v2)
